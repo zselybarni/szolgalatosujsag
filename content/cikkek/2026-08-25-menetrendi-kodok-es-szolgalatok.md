@@ -14,18 +14,18 @@ Az idei évben az első csoportszolgálatuk **augusztus 27**-én lesz. A menetre
 kód ekkor **Cf** (2 normál vonat).
 
 A második csoportszolgálatunk **szeptember 16**-án lesz. A menetrendi kód akkor
-**D** (2 normál vonat).
+**CS** (2 normál vonat).
 
 A harmadik és negyedik csoportszoli **október 3**-án és **22**-én lesz.
-Menetrendi kódok: **B+f** és **D** (3 normál és 2 normál vonat).
+Menetrendi kódok: **BSfg** és **D** (3 normál és 2 normál vonat).
 
 Az ötödik és hatodik csoportszoli **november 6**-án és **24**-én fog sorra
-kerülni. Az akkori menetrendi kód: **Dt** (2 vonat).
+kerülni. Az akkori menetrendi kód: **CtS2** (2 vonat).
 
 A hetedik és nyolcadik csoportszolgálatok **december 12**-én és **30**-án
-lesznek. Menetrendi kódok: **Dt** és **D** (2 vonat).
+lesznek. Menetrendi kódok: **CtS2** és **CS** (2 vonat).
 
-A nyolcadik csoportszoli **2027\. január 17**-én **D** (2 vonatos) menetrendi
+A kilencedik csoportszoli **2027\. január 17**-én **D** (2 vonatos) menetrendi
 kóddal lesz.
 
 Egyenlőre ennyi menetrend volt meghirdetve, reméljük, hogy ezzel is sokat
