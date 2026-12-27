@@ -5,6 +5,7 @@ lead: >
   Jó elmélkedést!
 section: vizsga
 author: Szerkesztőség
+cover: content/images/75e498e5-30cf-4e8c-8c30-86ebd65a537b.png
 tags: [vizsga, kiváló, tanulás]
 ---
 
