@@ -1,10 +1,10 @@
 ---
-title: Heti vizsgakérdés
+title: 1. Heti vizsgakérdés
 date: 2026-12-09
 lead: >
   Jó elmélkedést!
 section: vizsga
-cover: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMtIGsdkzaHYz5eqhk2L2xKdpavTW2fLPXD294YG4zkdFPK50tQr_53kfs&s=10
+cover: content/images/75e498e5-30cf-4e8c-8c30-86ebd65a537b.png
 coverAlt: Vizsgafeladatlap (nem gyermekvasúti)
 tags: [vizsga, tanulás, kiváló]
 ---
