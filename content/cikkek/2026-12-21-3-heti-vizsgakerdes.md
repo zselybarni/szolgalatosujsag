@@ -26,3 +26,5 @@ Mik a vágányútbeállítás elrendelés utáni teendők?
 7\. Jelzőállitás
 
 8\. Vonatfogadás és megfigyelés (jelzés adás/továbbítás- *ha kell)*
+
+Jó tanulást!
