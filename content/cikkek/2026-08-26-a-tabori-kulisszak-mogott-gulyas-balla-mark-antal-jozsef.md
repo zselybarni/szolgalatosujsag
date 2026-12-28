@@ -1,5 +1,5 @@
 ---
-title: A tábori kulisszák mögött (Gulyás-Balla Márk Antal József)
+title: A tábori kulisszák mögött (Gulyás-Balla Márk)
 date: 2026-08-26
 lead: >
   Titkok a szervezéssel kapcsolatban.
